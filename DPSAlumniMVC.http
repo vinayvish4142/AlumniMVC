@@ -1,0 +1,6 @@
+@DPSAlumniMVC_HostAddress = http://localhost:5292
+
+GET {{DPSAlumniMVC_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
